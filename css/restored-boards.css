@@ -1,0 +1,196 @@
+#bo_cate {
+  margin: 10px 0;
+}
+
+#bo_cate h2 {
+  display: none;
+}
+
+#bo_cate ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+#bo_cate a {
+  display: block;
+  padding: 0 10px;
+  line-height: 26px;
+  border-radius: 3px;
+  background: #ddd;
+  color: #111;
+}
+
+#bo_cate a:is(:hover, :focus-visible),
+#bo_cate #bo_cate_on {
+  background: #0f75bd;
+  color: #fff;
+}
+
+#bo_cate #bo_cate_on {
+  font-weight: 700;
+}
+
+.certi #gall_ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2%;
+  margin-bottom: 40px;
+}
+
+.certi .gall_box {
+  position: relative;
+}
+
+.certi .gall_img {
+  aspect-ratio: 101 / 143;
+  overflow: hidden;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-top: 7px solid #0185d7;
+}
+
+.certi .gall_img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.certi .gall_text_href {
+  padding: 14px 6px;
+  text-align: center;
+}
+
+.board-video {
+  margin: 0 auto 1.25rem;
+  max-width: 900px;
+}
+
+.board-video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+#faq_sch {
+  padding: 30px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  background: #fff;
+  text-align: center;
+}
+
+#faq_sch .sch_tit {
+  display: inline-block;
+  margin-right: 10px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+#faq_sch .frm_input {
+  width: min(300px, calc(100% - 82px));
+  height: 40px;
+  padding: 0 10px;
+  border: 1px solid #646982;
+}
+
+#faq_sch .btn_submit {
+  height: 40px;
+  padding: 0 10px;
+  background: #17462c;
+  color: #fff;
+  font-weight: 700;
+}
+
+#faq_wrap .empty_list,
+.preview-inquiry-notice {
+  margin: 1.25rem 0;
+  text-align: center;
+}
+
+#bo_w {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+#bo_w .product_inquiry_wrap {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1%;
+}
+
+#bo_w .company {
+  grid-column: 1 / -1;
+}
+
+#bo_w .write_div {
+  position: relative;
+  margin-bottom: 18px;
+  font-size: 18px;
+}
+
+#bo_w .frm_input,
+#bo_w textarea {
+  width: 100%;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+
+#bo_w .frm_input {
+  min-height: 50px;
+}
+
+#bo_w .file_wr {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 50px;
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+}
+
+#bo_w .file_wr label {
+  margin: 0;
+}
+
+#bo_w .file_wr input {
+  min-width: 0;
+  max-width: 100%;
+}
+
+#bo_w .btn_confirm {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+#bo_w .btn_confirm .btn {
+  min-width: 86px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+}
+
+#bo_w #btn_submit {
+  background: #0f75bd;
+  color: #fff;
+  opacity: .55;
+}
+
+@media (max-width: 1200px) {
+  .certi #gall_ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 768px) {
+  .certi #gall_ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  #faq_sch { padding: 20px 12px; }
+  #faq_sch .sch_tit { display: block; margin: 0 0 15px; }
+  #bo_w .product_inquiry_wrap { grid-template-columns: 1fr; }
+  #bo_w .write_div { font-size: 16px; }
+}
