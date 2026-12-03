@@ -1,0 +1,139 @@
+#lang a[aria-disabled="true"] {
+  color: #222;
+  cursor: default;
+}
+
+.gnb_1dli:focus-within > .gnb_2dul {
+  visibility: visible;
+  opacity: 1;
+}
+
+#tnb .btnMenu:focus-visible,
+.total_m li button:focus-visible,
+.btnMenuClose:focus-visible,
+.store_slick .slick-arrow:focus-visible,
+#main_03 .tabs button:focus-visible {
+  outline: 2px solid #0f75bd;
+  outline-offset: -2px;
+}
+
+#total_m_lay {
+  max-height: 100dvh;
+  transition: right 200ms ease-out;
+}
+
+body.menu-open {
+  overflow: hidden;
+}
+
+body.menu-open #total_m_lay {
+  right: 0;
+}
+
+body.menu-open .fix_bg {
+  display: block;
+}
+
+.total_m li.open > ul {
+  display: block;
+}
+
+.btnMenuClose[hidden],
+.depth02[hidden] {
+  display: none !important;
+}
+
+.preview-map {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  padding: 1rem;
+  background: #f3f5f6;
+}
+
+.preview-map a {
+  color: #17464a;
+  text-decoration: underline;
+}
+
+#bo_v_atc img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 900px) {
+  #sub_con .history .his_cont .cont_wrap .his_right {
+    width: calc(100% - 50px);
+    min-width: 0;
+  }
+
+}
+
+@media (max-width: 768px) {
+  #list_wrap {
+    overflow: visible;
+  }
+
+  #list_wrap #bo_list {
+    min-width: 0;
+  }
+
+  .store #bo_list :is(table, tbody) {
+    display: block;
+    width: 100%;
+  }
+
+  .store #bo_list thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .store #bo_list tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "name details" "category region" "address address" "phone phone";
+    gap: 4px 12px;
+    align-items: center;
+    padding: 14px 10px;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .store #bo_list tbody td {
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    text-align: left;
+    overflow-wrap: anywhere;
+  }
+
+  .store #bo_list .td_subject { grid-area: name; font-weight: 700; }
+  .store #bo_list .td_mapview { grid-area: details; }
+  .store #bo_list .td_gubun { grid-area: category; }
+  .store #bo_list .td_county { grid-area: region; text-align: right; }
+  .store #bo_list .td_address { grid-area: address; }
+  .store #bo_list .td_call { grid-area: phone; }
+  .store #bo_list .empty_table { grid-column: 1 / -1; text-align: center; }
+  .store #bo_list .newMapBtn { padding-inline: 10px; }
+
+  .store .search_flex {
+    gap: 6px;
+  }
+
+  .store .search_select {
+    min-width: 0;
+    width: auto;
+  }
+
+  .store .search_input {
+    min-width: 0;
+  }
+
+  .store .search_submit_btn {
+    width: auto;
+    padding-inline: 12px;
+    flex-shrink: 0;
+  }
+}
